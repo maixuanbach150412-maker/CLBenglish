@@ -180,7 +180,8 @@
       backdrop-filter: blur(10px);
       box-shadow:var(--shadow-nav);
     }
-    nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;} 
+    /* MODIFIED: Changed max-width to 100% for full screen */
+    nav{max-width:100%;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;} 
     .logo{font-weight:800;color:var(--primaryA);letter-spacing:-0.5px;font-size:24px;} 
     .logo span {color:var(--primaryB)!important;} 
     .menu{display:flex;gap:20px;align-items:center;}
@@ -217,7 +218,8 @@
         z-index: 10;
     }
 
-    .hero{max-width:1200px;margin:60px auto 80px;padding:40px 24px;display:grid;grid-template-columns:1fr 520px;gap:40px;align-items:center;}
+    /* MODIFIED: Changed max-width to 100% for full screen */
+    .hero{max-width:100%;margin:60px auto 80px;padding:40px 24px;display:grid;grid-template-columns:1fr 520px;gap:40px;align-items:center;}
     .hero-left h1{margin:0 0 20px 0;}
     .hero-left p{color:var(--muted);margin:0 0 30px 0;font-size:18px;line-height:1.7;}
     
@@ -277,7 +279,8 @@
       4. SECTIONS & CARDS (Soft Edges)
       ====================================
     */
-    .section{max-width:1200px;margin:80px auto;padding:40px 24px;} 
+    /* MODIFIED: Changed max-width to 100% for full screen */
+    .section{max-width:100%;margin:80px auto;padding:40px 24px;} 
     .grid{display:grid;gap:30px;}
     .grid-cols-4{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
     
@@ -647,7 +650,7 @@
   <section id="register" class="section">
     <h2 class="scroll-reveal">Tham gia CLB</h2>
     <form id="registrationForm" action="https://formspree.io/f/YOUR_UNIQUE_CODE" method="POST" class="card scroll-reveal" style="display:flex;gap:16px;flex-wrap:wrap;padding:30px; transition-delay: 0.1s;">
-      <p class="muted" style="width:100%;"></p>
+      <p class="muted" style="width:100%;">**QUAN TRỌNG: Thay `YOUR_UNIQUE_CODE` trong mã nguồn bằng mã Formspree của bạn để form hoạt động.</p>
       <input placeholder="Họ và tên" name="name" id="rname" style="flex:1;min-width:240px;" required />
       <input placeholder="Email" name="_replyto" id="remail" type="email" style="flex:1;min-width:240px;" required />
       <input placeholder="Số điện thoại (nếu có)" name="phone" id="rphone" style="flex:1;min-width:240px;" />
@@ -836,4 +839,4 @@
   });
 </script>
 </body>
-</html>**QUAN TRỌNG: Thay `YOUR_UNIQUE_CODE` trong mã nguồn bằng mã Formspree của bạn để form hoạt động.
+</html>
