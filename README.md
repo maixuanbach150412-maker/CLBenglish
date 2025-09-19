@@ -498,7 +498,7 @@
 
   <section id="vocabulary" class="section">
     <h2 class="scroll-reveal">Chủ đề từ vựng</h2>
-    <div class="cards-row scroll-reveal" style="transition-delay: 0.1s;">
+    <div class="grid grid-cols-4 scroll-reveal" style="transition-delay: 0.1s;">
       <div class="card">
         <img class="lesson-img" src="https://www.sita.aero/contentassets/68e67ee3fd884a95bacaba3d352e05c4/t-banner-image-1-1920x800px.png" alt="Travel">
         <h3>Travel & Transport</h3>
@@ -514,6 +514,7 @@
         <h3>Technology</h3>
         <p class="muted">software, device, update, AI, network...</p>
       </div>
+      <div class="card" style="opacity:0; pointer-events:none; box-shadow:none;"></div>
     </div>
   </section>
 
@@ -575,6 +576,7 @@
       <div class="dict-left">
         <input id="wordInput" placeholder="Nhập từ (ví dụ: example)" />
         <div style="display:flex;gap:12px;margin-top:12px;">
+          <button class="btn-solid" onclick="lookupWord()" style="background:var(--primaryB); color:var(--primaryA); box-shadow:none;">Tra từ</button>
           <button class="audio-btn" onclick="playTTS('uk')">🔊 UK</button>
           <button class="audio-btn" onclick="playTTS('us')">🔊 US</button>
         </div>
@@ -644,7 +646,8 @@
 
   <section id="register" class="section">
     <h2 class="scroll-reveal">Tham gia CLB</h2>
-    <form id="registrationForm" action="YOUR_FORMSPREE_ENDPOINT" method="POST" class="card scroll-reveal" style="display:flex;gap:16px;flex-wrap:wrap;padding:30px; transition-delay: 0.1s;">
+    <form id="registrationForm" action="https://formspree.io/f/YOUR_UNIQUE_CODE" method="POST" class="card scroll-reveal" style="display:flex;gap:16px;flex-wrap:wrap;padding:30px; transition-delay: 0.1s;">
+      <p class="muted" style="width:100%;"></p>
       <input placeholder="Họ và tên" name="name" id="rname" style="flex:1;min-width:240px;" required />
       <input placeholder="Email" name="_replyto" id="remail" type="email" style="flex:1;min-width:240px;" required />
       <input placeholder="Số điện thoại (nếu có)" name="phone" id="rphone" style="flex:1;min-width:240px;" />
@@ -833,4 +836,4 @@
   });
 </script>
 </body>
-</html>
+</html>**QUAN TRỌNG: Thay `YOUR_UNIQUE_CODE` trong mã nguồn bằng mã Formspree của bạn để form hoạt động.
